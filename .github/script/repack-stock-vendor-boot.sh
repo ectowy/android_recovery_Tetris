@@ -1,5 +1,5 @@
 #!/bin/bash
-# Repack TWRP into the galaga vendor_boot two-fragment layout.
+# Repack TWRP into the Tetris vendor_boot two-fragment layout.
 # Fragment 0: stock platform minus stock recovery userspace.
 # Fragment 1: TWRP recovery root.
 # Usage: repack-stock-vendor-boot.sh [--permissive|--enforcing]
@@ -24,9 +24,9 @@ else
         top=$(cd "$script_dir/../../.." && pwd)
     fi
 fi
-device=$top/device/nothing/galaga
-product=$top/out/target/product/galaga
-work=$product/galaga-repack
+device=$top/device/nothing/Tetris
+product=$top/out/target/product/Tetris
+work=$product/Tetris-repack
 rm -rf "$work"; mkdir -p "$work"
 
 mkbootimg="python3 $top/system/tools/mkbootimg/mkbootimg.py"
@@ -182,7 +182,7 @@ $mkbootimg \
     --ramdisk_type 2 --ramdisk_name recovery --vendor_ramdisk_fragment "$work/twrp.lz4" \
     --vendor_boot "$work/vendor_boot-unsigned.img"
 
-output=$product/vendor_boot-ofox-galaga.img
+output=$product/vendor_boot-ofox-Tetris.img
 cp "$work/vendor_boot-unsigned.img" "$output"
 
 # Zero-salt test AVB footer for unlocked bootloader use.
