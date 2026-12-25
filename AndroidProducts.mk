@@ -18,7 +18,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/fox_galaga.mk
+    $(LOCAL_DIR)/fox_Tetris.mk
 
 COMMON_LUNCH_CHOICES := \
-    fox_galaga-ap2a-eng
+    fox_Tetris-ap2a-eng
