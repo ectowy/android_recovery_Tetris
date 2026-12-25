@@ -4,8 +4,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/nothing/galaga
-KERNEL_PATH := device/nothing/galaga/prebuilt
+DEVICE_PATH := device/nothing/Tetris
+KERNEL_PATH := device/nothing/Tetris/prebuilt
 
 # For building with minimal manifest
 ALLOW_MISSING_DEPENDENCIES := true
@@ -47,7 +47,7 @@ TARGET_2ND_CPU_VARIANT_RUNTIME := cortex-a55
 OVERRIDE_TARGET_FLATTEN_APEX := true
 
 # Bootloader
-TARGET_BOOTLOADER_BOARD_NAME := galaga
+TARGET_BOOTLOADER_BOARD_NAME := Tetris
 TARGET_NO_BOOTLOADER := true
 
 # Resolution
@@ -127,7 +127,7 @@ TARGET_USERIMAGES_USE_F2FS := true
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/recovery/root/recovery.fstab
 
 # Crypto: FBE (file-based) v2 + metadata encryption (dm-default-key).
-# galaga uses an AIDL Trustonic KeyMint 3.0 / Gatekeeper stack; the TEE
+# Tetris uses an AIDL Trustonic KeyMint 3.0 / Gatekeeper stack; the TEE
 # userspace is brought up from init.recovery.mt6878.rc.
 BOARD_USES_METADATA_PARTITION := true
 TW_INCLUDE_CRYPTO := true
