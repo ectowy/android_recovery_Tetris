@@ -34,3 +34,5 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # The module_sdk CrashRecovery prebuilt validates its jar even without the apex
 PRODUCT_APEX_SYSTEM_SERVER_JARS += com.android.crashrecovery:service-crashrecovery
+
+OF_NO_REFLASH_CURRENT_ORANGEFOX=0
