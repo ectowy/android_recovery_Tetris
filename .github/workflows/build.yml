@@ -22,7 +22,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: galaga-recovery
+  group: Tetris-recovery
   cancel-in-progress: false
 
 jobs:
@@ -33,8 +33,8 @@ jobs:
       FOX_BRANCH: "16.0"
       BUILD_MODE: ${{ github.event.inputs.build_mode || 'artifact' }}
       USE_CACHE: ${{ inputs.use_cache }}
-      DEVICE: galaga
-      LUNCH: fox_galaga-ap2a-eng
+      DEVICE: Tetris
+      LUNCH: fox_Tetris-ap2a-eng
       USE_CCACHE: "1"
       CCACHE_DIR: /tmp/ccache
       CCACHE_EXEC: /usr/bin/ccache
@@ -86,7 +86,7 @@ jobs:
       - name: Set executable modes
         run: |
           chmod 755 .github/script/repack-stock-vendor-boot.sh
-          chmod 755 recovery/root/system/bin/galaga_tee_prep.sh
+          chmod 755 recovery/root/system/bin/Tetris_tee_prep.sh
           chmod 755 recovery/root/vendor/bin/mcDriverDaemon
           find recovery/root/vendor/bin/hw -type f -exec chmod 755 {} +
 
@@ -186,7 +186,7 @@ jobs:
           set -eo pipefail
           mkdir -p artifacts release
           OUT="ofox/out/target/product/${DEVICE}"
-          IMG="$OUT/vendor_boot-ofox-galaga.img"
+          IMG="$OUT/vendor_boot-ofox-Tetris.img"
           if [ ! -f "$IMG" ]; then
             echo "Missing $IMG"
             exit 1
